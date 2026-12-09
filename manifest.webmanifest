@@ -1,0 +1,11 @@
+{
+  "name": "Spam Inspector",
+  "short_name": "Spam Inspector",
+  "description": "Free spam email checker. Paste, upload, photograph or speak a message.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#edf1f5",
+  "theme_color": "#0b6e75",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
